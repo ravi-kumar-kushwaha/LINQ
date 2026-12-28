@@ -1,0 +1,15 @@
+/workspaces/LINQ/LINQ/bin/Debug/net10.0/LINQ
+/workspaces/LINQ/LINQ/bin/Debug/net10.0/LINQ.deps.json
+/workspaces/LINQ/LINQ/bin/Debug/net10.0/LINQ.runtimeconfig.json
+/workspaces/LINQ/LINQ/bin/Debug/net10.0/LINQ.dll
+/workspaces/LINQ/LINQ/bin/Debug/net10.0/LINQ.pdb
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.AssemblyInfoInputs.cache
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.AssemblyInfo.cs
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.csproj.CoreCompileInputs.cache
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.sourcelink.json
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.dll
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/refint/LINQ.dll
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.pdb
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/LINQ.genruntimeconfig.cache
+/workspaces/LINQ/LINQ/obj/Debug/net10.0/ref/LINQ.dll
